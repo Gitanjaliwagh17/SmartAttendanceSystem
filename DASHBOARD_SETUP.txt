@@ -1,0 +1,36 @@
+SMART ATTENDANCE DASHBOARD - SETUP
+
+1. Keep the dashboard_app.py, templates, static, attendance, models,
+   dataset, students.csv and verified_student_mapping.csv in the same
+   SmartAttendanceSystem project folder.
+
+2. Open Command Prompt in the project folder.
+
+3. Activate your existing environment:
+   venv\Scripts\activate
+
+4. Install Flask:
+   python -m pip install -r requirements-dashboard.txt
+
+5. Start the dashboard:
+   python dashboard_app.py
+
+6. Open this address in Chrome:
+   http://127.0.0.1:5000
+
+7. Click Live Attendance, then Start attendance. Allow the webcam if
+   Windows/browser prompts. Stop the camera before closing the terminal.
+
+IMPORTANT:
+- Do not run smart_attendance.py and dashboard_app.py at the same time:
+  both need exclusive access to webcam 0.
+- Dashboard reads verified_student_mapping.csv for official student
+  register size, models/student_embeddings.pkl for enrolled count, and
+  attendance/*.csv for actual attendance.
+- The "Not yet marked" figure means face-enrolled students not yet
+  recorded in today's CSV. It is NOT an official absent count.
+- Similarity threshold 0.45 is provisional and must be validated.
+- This local prototype has no login/authentication. Do not expose it to
+  the public internet or use it for official biometric decisions.
+- Flask loads InsightFace in a background thread when Start attendance
+  is clicked. The first start may take some time.

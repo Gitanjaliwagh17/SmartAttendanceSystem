@@ -1,0 +1,27 @@
+Dataset,Old_Folder_Name,Suggested_Name,Roll_Number,Official_Name,Match_Score,Status
+studentrecord_girls,Aditi_Hade,,,HADE ADITI RAMESHWAR,0.52,MANUAL_REVIEW
+studentrecord_girls,Ashwini_Tandale,,,TANDALE ASHWINI POPAT,0.48,MANUAL_REVIEW
+studentrecord_girls,chaitali_bhangale,,,PAITHANE ROHIT BHAUSAHEB,0.53,MANUAL_REVIEW
+studentrecord_girls,kirtika_gore,,,GORE KARTIKI SANJAY,0.43,MANUAL_REVIEW
+studentrecord_girls,Prachi_shinde,,,KHILLARI PRACHI BHIKA,0.52,MANUAL_REVIEW
+studentrecord_girls,priyani_kanade,KANADE_PRIYANI_MANOJ,AI2322,KANADE PRIYANI MANOJ,0.58,REVIEW
+studentrecord_girls,Rasika_Suradkar,,,TAMBE SANIKA RAMESH,0.45,MANUAL_REVIEW
+studentrecord_girls,Riya_kakde,,,REDDY RIYA RAVI,0.45,MANUAL_REVIEW
+studentrecord_girls,Riya_Rawat,,,REDDY RIYA RAVI,0.55,MANUAL_REVIEW
+studentrecord_girls,Riya_reddy,,,REDDY RIYA RAVI,0.45,MANUAL_REVIEW
+studentrecord_girls,Sanika_jamle,TAMBE_SANIKA_RAMESH,AI2325,TAMBE SANIKA RAMESH,0.64,REVIEW
+studentrecord_girls,Srushti_tamgade,,,TANGADE SRUSHTI SANTOSH,0.46,MANUAL_REVIEW
+studentrecord_girls,Vaishanavi_Holkar,,,KATHAR VAISHNAVI RAJU,0.57,MANUAL_REVIEW
+studentrecord_girls,vaishnavi_kathar,,,KATHAR VAISHNAVI RAJU,0.59,MANUAL_REVIEW
+studentrecord_boys,Abhishek_kolte,KOLTE_ABHISHEK_GANESH,AI2301,KOLTE ABHISHEK GANESH,0.56,REVIEW
+studentrecord_boys,Ganesh_Ghumale,,,GHUMADE GANESH MORESHWAR,0.46,MANUAL_REVIEW
+studentrecord_boys,Jay_mainkar,,,MAINKAR JAY RAJU,0.58,MANUAL_REVIEW
+studentrecord_boys,Pradip_Dhamane,,,MHASKE DIPAK ANNA,0.5,MANUAL_REVIEW
+studentrecord_boys,Raviraj_Deshmukh,,,KATHAR VAISHNAVI RAJU,0.47,MANUAL_REVIEW
+studentrecord_boys,Rehan_Pathan,,,MHASKE DIPAK ANNA,0.46,MANUAL_REVIEW
+studentrecord_boys,Rohit_Paithane,,,SHINDE PRACHI MANOJ,0.47,MANUAL_REVIEW
+studentrecord_boys,Ruturaj_Solanke,,,SOLANKE RUTURAJ RAMESHWAR,0.49,MANUAL_REVIEW
+studentrecord_boys,Samnath_Sapke,,,SAPKE SOMNATH RAVINDRA,0.5,MANUAL_REVIEW
+studentrecord_boys,Sarthak_Yelmar,,,YELMAR SARTHAK BHARAT,0.56,MANUAL_REVIEW
+studentrecord_boys,Shriyog_Bhinde,,,BHENDE SHRIYOG YOGESH,0.5,MANUAL_REVIEW
+studentrecord_boys,Yash_Ghuge,,,GHUGE YASH SANJAY,0.42,MANUAL_REVIEW
